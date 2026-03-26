@@ -1,50 +1,40 @@
-# Welcome to your Expo app 👋
+# PantryChef 🍳
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An AI-powered React Native application that transforms a simple photo of your fridge ingredients into actionable recipe suggestions. 
 
-## Get started
+By chaining multimodal AI vision with a structured food data API, PantryChef eliminates the friction of manual ingredient entry and helps users figure out what to cook with exactly what they have on hand.
 
-1. Install dependencies
+## ✨ Key Features
 
-   ```bash
-   npm install
-   ```
+* **Multimodal AI Vision:** Integrates Google's Gemini 2.5 Flash model to instantly identify raw ingredients from user-captured photos.
+* **Dynamic Recipe Generation:** Passes AI-extracted data to the Spoonacular REST API to fetch highly relevant recipes, including a breakdown of "used" vs. "missing" ingredients.
+* **Native Hardware Integration:** Utilizes `expo-image-picker` for seamless cross-platform camera and gallery access.
+* **Resilient Architecture:** Features custom auto-retry logic with staggered delays to gracefully handle API rate limits and server congestion.
+* **Modern Navigation:** Built with Expo Router for scalable, file-based routing.
 
-2. Start the app
+## 🛠️ Tech Stack
 
-   ```bash
-   npx expo start
-   ```
+* **Frontend:** React Native, Expo (Router)
+* **AI Model:** Google Gemini 2.5 Flash API
+* **Data API:** Spoonacular Recipe API
+* **State & Async:** React Hooks, Promises, Custom Fetch Pipelines
 
-In the output, you'll find options to open the app in a
+## 📱 Screenshots
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+<div align="center">
+  <img src="./screenshots/home.png" alt="Home Screen" width="30%" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./screenshots/camera.png" alt="Camera Integration" width="30%" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./screenshots/results.png" alt="Recipe Results" width="30%" />
+</div>
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🚀 Getting Started
 
-## Get a fresh project
+To run this project locally, you will need Node.js and the Expo CLI installed.
 
-When you're ready, run:
-
+### 1. Clone the repository
 ```bash
-npm run reset-project
+git clone [https://github.com/shahryar-dev/PantryChef.git](https://github.com/shahryar-dev/PantryChef.git)
+cd PantryChef
 ```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
